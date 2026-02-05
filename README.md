@@ -27,4 +27,4 @@ Browsers (Chrome/Firefox) disable advanced features on insecure connections. By 
 - **Supabase/Auth** functions will no longer crash with `DOMException`.
 
 ---
-*Created for the "FakeBank" Recon Lab community.*
+
